@@ -1,6 +1,6 @@
-# I'm Henrique Ferreira
+# Henrique Ferreira
 
-A **road cycling** enthusiast and **product engineer** with 25+ years of experience shipping **digital products** for web, desktop and mobile, to the highest standards.
+I'm a **road cycling** enthusiast and **product engineer** with 25+ years of experience shipping **digital products** for web, desktop and mobile, to the highest standards.
 
 🌐 [henriquebf.com](https://henriquebf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/henrique-bf) · 🚴 [Strava](https://www.strava.com/athletes/2498325) · 📸 [Instagram](https://www.instagram.com/henriquebf/)
 
