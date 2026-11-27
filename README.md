@@ -6,14 +6,14 @@ A **road cycling** enthusiast and **product engineer** with 25+ years of experie
 
 ---
 
-## 🛠️ What I do
+## What I do
 
 - **Indie Software**: Build and maintain my own self-funded, privacy-friendly products.
 - **R&D Consultancy**: Research, prototype and advise on new technologies and ambitious ideas, so you can de-risk your roadmap before committing.
 - **Digital Sovereignty**: Help teams move their cloud and business tools away from big-tech providers to open-source and EU-based alternatives they control.
 - **AI as an Opportunity**: Automate repetitive tasks with token-efficient AI, so teams can use their best tool: their brains.
 
-## 🧰 Tech I work with
+## Tech I have worked with
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
