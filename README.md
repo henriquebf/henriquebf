@@ -4,8 +4,6 @@ A **road cycling** enthusiast and **product engineer** with 25+ years of experie
 
 🌐 [henriquebf.com](https://henriquebf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/henrique-bf) · 🚴 [Strava](https://www.strava.com/athletes/2498325) · 📸 [Instagram](https://www.instagram.com/henriquebf/)
 
----
-
 ## What I do
 
 - **Indie Software**: Build and maintain my own self-funded, privacy-friendly products.
@@ -26,4 +24,3 @@ A **road cycling** enthusiast and **product engineer** with 25+ years of experie
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-
