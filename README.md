@@ -1,4 +1,4 @@
-# Hi, I'm Henrique Ferreira 👋
+# I'm Henrique Ferreira
 
 A **road cycling** enthusiast and **product engineer** with 25+ years of experience shipping **digital products** for web, desktop and mobile, to the highest standards.
 
