@@ -2,18 +2,16 @@
 
 A **road cycling** enthusiast and **product engineer** with 25+ years of experience shipping **digital products** for web, desktop and mobile, to the highest standards.
 
-Founder of [**Neat**](https://thisisneat.co), a digital product studio in Delft 🇳🇱 that builds and scales digital products, from product specification and architecture to implementation and ongoing maintenance.
-
 🌐 [henriquebf.com](https://henriquebf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/henrique-bf) · 🚴 [Strava](https://www.strava.com/athletes/2498325) · 📸 [Instagram](https://www.instagram.com/henriquebf/)
 
 ---
 
 ## 🛠️ What I do
 
-- **Indie Software**: I build and maintain my own self-funded, privacy-friendly products.
-- **R&D Consultancy**: I research, prototype and advise on new technologies and ambitious ideas, so you can de-risk your roadmap before committing.
-- **Digital Sovereignty**: I help teams move their cloud and business tools away from big-tech providers to open-source and EU-based alternatives they control.
-- **AI as an Opportunity**: I automate repetitive tasks with token-efficient AI, so teams can use their best tool: their brains.
+- **Indie Software**: Build and maintain my own self-funded, privacy-friendly products.
+- **R&D Consultancy**: Besearch, prototype and advise on new technologies and ambitious ideas, so you can de-risk your roadmap before committing.
+- **Digital Sovereignty**: Help teams move their cloud and business tools away from big-tech providers to open-source and EU-based alternatives they control.
+- **AI as an Opportunity**: Automate repetitive tasks with token-efficient AI, so teams can use their best tool: their brains.
 
 ## 🧰 Tech I work with
 
@@ -29,6 +27,3 @@ Founder of [**Neat**](https://thisisneat.co), a digital product studio in Delft 
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
----
-
-☕ Want to talk about a project? [Get in touch](https://henriquebf.com) for a coffee or video call.
