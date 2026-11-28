@@ -4,7 +4,7 @@ I'm a **road cycling** enthusiast and **product engineer** with 25+ years of exp
 
 🌐 [henriquebf.com](https://henriquebf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/henrique-bf) · 🚴 [Strava](https://www.strava.com/athletes/2498325) · 📸 [Instagram](https://www.instagram.com/henriquebf/)
 
-## What I do
+## What I'm currently doing:
 
 #### Indie Software:
 Build and maintain my own self-funded, privacy-friendly products.
@@ -18,7 +18,7 @@ Help teams move their cloud and business tools away from big-tech providers to o
 #### AI as an Opportunity: 
 Automate repetitive tasks with token-efficient AI, so teams can use their best tool: their brains.
 
-## Tech I have been working with
+## My favourite stack and tools:
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
