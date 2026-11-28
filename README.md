@@ -4,7 +4,7 @@ I'm a **road cycling** enthusiast and **product engineer** with 25+ years of exp
 
 🌐 [henriquebf.com](https://henriquebf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/henrique-bf) · 🚴 [Strava](https://www.strava.com/athletes/2498325) · 📸 [Instagram](https://www.instagram.com/henriquebf/)
 
-## What I'm currently doing:
+## What I'm currently working on:
 
 #### Indie Software:
 Build and maintain my own self-funded, privacy-friendly products.
