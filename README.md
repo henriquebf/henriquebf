@@ -4,19 +4,12 @@ I'm a **road cycling** enthusiast and **product engineer** with 25+ years of exp
 
 🌐 [henriquebf.com](https://henriquebf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/henrique-bf) · 🚴 [Strava](https://www.strava.com/athletes/2498325)
 
-## What I'm currently working on:
+## What I have been working on:
 
-#### Indie Software:
-Build and maintain my own self-funded, privacy-friendly products.
-
-#### R&D Consultancy: 
-Research, prototype and advise on new technologies and ambitious ideas, so you can de-risk your roadmap before committing.
-
-#### Digital Sovereignty: 
-Help teams move their cloud and business tools away from big-tech providers to open-source and EU-based alternatives they control.
-
-#### AI as an Opportunity: 
-Automate repetitive tasks with token-efficient AI, so teams can use their best tool: their brains.
+- **Indie Software:** Build and maintain my own self-funded, privacy-friendly products.
+- **R&D Consultancy**: Research, prototype and advise on new technologies and ambitious ideas.
+- **Digital Sovereignty:**  Move cloud infrastructure away from big-tech providers to open-source/EU-based alternatives.
+- **AI as an Opportunity:** Automate repetitive tasks with token-efficient AI, so teams can use their best tool: their brains.
 
 ## Technologies I employ:
 
