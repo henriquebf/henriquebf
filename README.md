@@ -18,7 +18,7 @@ Help teams move their cloud and business tools away from big-tech providers to o
 #### AI as an Opportunity: 
 Automate repetitive tasks with token-efficient AI, so teams can use their best tool: their brains.
 
-## Stack I'm familiar with:
+## Technologies I employ:
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
