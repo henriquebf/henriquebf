@@ -11,6 +11,13 @@ I'm a **road cycling** enthusiast and **product engineer** with 25+ years of exp
 - **Digital Sovereignty:**  Move cloud infrastructure away from big-tech providers to open-source/EU-based alternatives.
 - **AI as an Opportunity:** Harness AI to work for me, not just do my work.
 
+## Projects:
+
+<p>
+  <a href="[https://example.com/1](https://neat-doc.com/)"><img width="300" alt="linkedin-neat-doc" src="https://github.com/user-attachments/assets/5bb54b9f-5951-432b-9328-a56523ca4ca6" />
+</a>
+</p>
+
 ## Technologies I employ:
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
