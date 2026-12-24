@@ -4,7 +4,7 @@ I'm a **road cycling** enthusiast and **product engineer** with 25+ years of exp
 
 🌐 [henriquebf.com](https://henriquebf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/henrique-bf) · [👽 Reddit](https://www.reddit.com/user/henriquebf) · 🚴 [Strava](https://www.strava.com/athletes/2498325)
 
-## Where are my interests:
+## What I'm interested in:
 
 - **Indie Software:** Build and maintain my own self-funded, privacy-friendly products.
 - **R&D Consultancy**: Research, prototype and advise on new technologies and ambitious ideas.
@@ -12,10 +12,10 @@ I'm a **road cycling** enthusiast and **product engineer** with 25+ years of exp
 - **Robotics:** Exploring the hardware side and building my own bits, trying to understand the basics and training.
 - **Generative AI:** Harnessing AI to do work for me instead of doing my work.
 
-## Some of my projects:
+## Some featured projects:
 
 <p>
-  <a href="[https://example.com/1](https://neat-doc.com/)"><img width="300" alt="linkedin-neat-doc" src="https://github.com/user-attachments/assets/5bb54b9f-5951-432b-9328-a56523ca4ca6" />
+  <a href="[https://example.com/1](https://neat-doc.com/)"><img width="250" alt="linkedin-neat-doc" src="https://github.com/user-attachments/assets/5bb54b9f-5951-432b-9328-a56523ca4ca6" />
 </a>
 </p>
 
