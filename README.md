@@ -1,5 +1,3 @@
-# Henrique Ferreira
-
 I'm a **road cycling** enthusiast and **product engineer** with 25+ years of experience shipping **digital products** for web, desktop and mobile, to the highest standards.
 
 🌐 [henriquebf.com](https://henriquebf.com) · 💼 [LinkedIn](https://www.linkedin.com/in/henrique-bf) · [👽 Reddit](https://www.reddit.com/user/henriquebf) · 🚴 [Strava](https://www.strava.com/athletes/2498325)
