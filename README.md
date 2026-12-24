@@ -18,7 +18,7 @@ I'm a **road cycling** enthusiast and **product engineer** with 25+ years of exp
 </a>
 </p>
 
-## Technologies I employ:
+## Technologies:
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
