@@ -9,8 +9,8 @@ I'm a **road cycling** enthusiast and **product engineer** with 25+ years of exp
 - **Indie Software:** Build and maintain my own self-funded, privacy-friendly products.
 - **R&D Consultancy**: Research, prototype and advise on new technologies and ambitious ideas.
 - **Digital Sovereignty:**  Move cloud infrastructure away from big-tech providers to open-source/EU-based alternatives.
-- **Robotics** Exploring the hardware side and building my own bits, trying to understand the basics and training.
-- **Generative AI** Harnessing AI to do work for me instead of doing my work.
+- **Robotics:** Exploring the hardware side and building my own bits, trying to understand the basics and training.
+- **Generative AI:** Harnessing AI to do work for me instead of doing my work.
 
 ## Projects:
 
