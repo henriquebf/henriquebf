@@ -13,7 +13,7 @@ I'm a **road cycling** enthusiast and **product engineer** with 25+ years of exp
 #### Featured projects:
 
 <p>
-  <a href="[https://example.com/1](https://neat-doc.com/)"><img width="250" alt="linkedin-neat-doc" src="https://github.com/user-attachments/assets/5bb54b9f-5951-432b-9328-a56523ca4ca6" />
+  <a href="https://neat-doc.com/" target="_blank"><img width="250" alt="linkedin-neat-doc" src="https://github.com/user-attachments/assets/5bb54b9f-5951-432b-9328-a56523ca4ca6" />
 </a>
 </p>
 
